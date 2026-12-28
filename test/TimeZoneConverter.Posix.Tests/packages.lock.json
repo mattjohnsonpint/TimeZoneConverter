@@ -292,15 +292,15 @@
       "timezoneconverter.posix": {
         "type": "Project",
         "dependencies": {
-          "NodaTime": "[3.3.7, )",
+          "NodaTime": "[3.3.9, )",
           "TimeZoneConverter": "[8.0.1, )"
         }
       },
       "NodaTime": {
         "type": "CentralTransitive",
-        "requested": "[3.3.7, )",
-        "resolved": "3.3.7",
-        "contentHash": "4Rc3zup1sZqtlcgkWZOsjoVbhm+RkDvxrFDJfIxi7nr32ZgzVW+zCTBr827+KG/4r5owpchUjqx8tO4K2ZtpOw==",
+        "requested": "[3.3.9, )",
+        "resolved": "3.3.9",
+        "contentHash": "m7Ojjtg/95dhIeWe6Jz69xZs8aE7+3LM8c2V5wpChaug+3EO83uhC6cIitA8wqDeyYTauaNUW45p0xO9c8q0DA==",
         "dependencies": {
           "System.Runtime.CompilerServices.Unsafe": "6.1.2"
         }
@@ -535,15 +535,15 @@
       "timezoneconverter.posix": {
         "type": "Project",
         "dependencies": {
-          "NodaTime": "[3.3.7, )",
+          "NodaTime": "[3.3.9, )",
           "TimeZoneConverter": "[8.0.1, )"
         }
       },
       "NodaTime": {
         "type": "CentralTransitive",
-        "requested": "[3.3.7, )",
-        "resolved": "3.3.7",
-        "contentHash": "4Rc3zup1sZqtlcgkWZOsjoVbhm+RkDvxrFDJfIxi7nr32ZgzVW+zCTBr827+KG/4r5owpchUjqx8tO4K2ZtpOw=="
+        "requested": "[3.3.9, )",
+        "resolved": "3.3.9",
+        "contentHash": "m7Ojjtg/95dhIeWe6Jz69xZs8aE7+3LM8c2V5wpChaug+3EO83uhC6cIitA8wqDeyYTauaNUW45p0xO9c8q0DA=="
       }
     },
     "net10.0/win-x64": {
@@ -745,15 +745,15 @@
       "timezoneconverter.posix": {
         "type": "Project",
         "dependencies": {
-          "NodaTime": "[3.3.7, )",
+          "NodaTime": "[3.3.9, )",
           "TimeZoneConverter": "[8.0.1, )"
         }
       },
       "NodaTime": {
         "type": "CentralTransitive",
-        "requested": "[3.3.7, )",
-        "resolved": "3.3.7",
-        "contentHash": "4Rc3zup1sZqtlcgkWZOsjoVbhm+RkDvxrFDJfIxi7nr32ZgzVW+zCTBr827+KG/4r5owpchUjqx8tO4K2ZtpOw=="
+        "requested": "[3.3.9, )",
+        "resolved": "3.3.9",
+        "contentHash": "m7Ojjtg/95dhIeWe6Jz69xZs8aE7+3LM8c2V5wpChaug+3EO83uhC6cIitA8wqDeyYTauaNUW45p0xO9c8q0DA=="
       }
     },
     "net8.0/win-x64": {
@@ -955,15 +955,15 @@
       "timezoneconverter.posix": {
         "type": "Project",
         "dependencies": {
-          "NodaTime": "[3.3.7, )",
+          "NodaTime": "[3.3.9, )",
           "TimeZoneConverter": "[8.0.1, )"
         }
       },
       "NodaTime": {
         "type": "CentralTransitive",
-        "requested": "[3.3.7, )",
-        "resolved": "3.3.7",
-        "contentHash": "4Rc3zup1sZqtlcgkWZOsjoVbhm+RkDvxrFDJfIxi7nr32ZgzVW+zCTBr827+KG/4r5owpchUjqx8tO4K2ZtpOw=="
+        "requested": "[3.3.9, )",
+        "resolved": "3.3.9",
+        "contentHash": "m7Ojjtg/95dhIeWe6Jz69xZs8aE7+3LM8c2V5wpChaug+3EO83uhC6cIitA8wqDeyYTauaNUW45p0xO9c8q0DA=="
       }
     },
     "net9.0/win-x64": {
