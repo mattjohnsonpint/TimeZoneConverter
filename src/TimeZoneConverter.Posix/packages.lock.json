@@ -22,9 +22,9 @@
       },
       "Polyfill": {
         "type": "Direct",
-        "requested": "[11.4.5, )",
-        "resolved": "11.4.5",
-        "contentHash": "dIAO1ecvukEGrfbJDEmVtkxM7uZtwHfLJxTwFft92L4DjEKeyNbAQiq8WiFHwefiOQdeaNDhkHM8j7VPKKggkA=="
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "oOYjY3FhCIZBltiTe5eqnj2SBVZNwCbpnfokpcRMo2097WLoSDlD33XRvzpw1C72S1G6AZwvGkpFVGoE17BBFg=="
       },
       "Roslynator.Analyzers": {
         "type": "Direct",
@@ -89,9 +89,9 @@
       },
       "Polyfill": {
         "type": "Direct",
-        "requested": "[11.4.5, )",
-        "resolved": "11.4.5",
-        "contentHash": "dIAO1ecvukEGrfbJDEmVtkxM7uZtwHfLJxTwFft92L4DjEKeyNbAQiq8WiFHwefiOQdeaNDhkHM8j7VPKKggkA=="
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "oOYjY3FhCIZBltiTe5eqnj2SBVZNwCbpnfokpcRMo2097WLoSDlD33XRvzpw1C72S1G6AZwvGkpFVGoE17BBFg=="
       },
       "Roslynator.Analyzers": {
         "type": "Direct",
@@ -128,9 +128,9 @@
       },
       "Polyfill": {
         "type": "Direct",
-        "requested": "[11.4.5, )",
-        "resolved": "11.4.5",
-        "contentHash": "dIAO1ecvukEGrfbJDEmVtkxM7uZtwHfLJxTwFft92L4DjEKeyNbAQiq8WiFHwefiOQdeaNDhkHM8j7VPKKggkA=="
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "oOYjY3FhCIZBltiTe5eqnj2SBVZNwCbpnfokpcRMo2097WLoSDlD33XRvzpw1C72S1G6AZwvGkpFVGoE17BBFg=="
       },
       "Roslynator.Analyzers": {
         "type": "Direct",
@@ -157,9 +157,9 @@
       },
       "Polyfill": {
         "type": "Direct",
-        "requested": "[11.4.5, )",
-        "resolved": "11.4.5",
-        "contentHash": "dIAO1ecvukEGrfbJDEmVtkxM7uZtwHfLJxTwFft92L4DjEKeyNbAQiq8WiFHwefiOQdeaNDhkHM8j7VPKKggkA=="
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "oOYjY3FhCIZBltiTe5eqnj2SBVZNwCbpnfokpcRMo2097WLoSDlD33XRvzpw1C72S1G6AZwvGkpFVGoE17BBFg=="
       },
       "Roslynator.Analyzers": {
         "type": "Direct",
